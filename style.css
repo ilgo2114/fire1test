@@ -1,0 +1,139 @@
+
+body{margin:0;background:#f4f6f8;font-family:sans-serif}
+.wrap{display:flex;justify-content:center;padding:20px}
+.card{width:100%;max-width:800px;background:#fff;padding:20px;border-radius:15px}
+.img{width:100%;display:none;margin:10px 0}
+.qbox{background:#fafafa;padding:15px;border-radius:10px;margin-bottom:10px}
+#qtext{white-space:pre-wrap;line-height:1.6}
+.opt{display:block;width:100%;text-align:left;padding:12px;margin:5px 0;border-radius:10px;border:1px solid #ddd}
+.opt:hover{background:#eee}
+.correct{background:#eaf8f0}
+.wrong{background:#fdecec}
+.bar{height:6px;background:#eee;margin:10px 0}
+#bar{height:100%;background:#111;width:0%}
+
+
+#status {
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 8px;
+}
+
+#qnum {
+  font-weight: bold;
+  font-size: 18px;
+  margin-bottom: 8px;
+}
+
+#res {
+  min-height: 44px;
+  margin: 12px 0;
+  font-weight: bold;
+}
+
+.resultBox {
+  text-align: center;
+  margin: 20px 0;
+  padding: 18px;
+  background: #fafafa;
+  border-radius: 12px;
+}
+
+.score {
+  font-size: 32px;
+  font-weight: bold;
+  margin: 8px 0;
+}
+
+.wrongList {
+  margin-top: 20px;
+}
+
+.wrongList h2 {
+  font-size: 20px;
+  margin-bottom: 12px;
+}
+
+.wrongItem {
+  border: 1px solid #ddd;
+  background: #fafafa;
+  border-radius: 12px;
+  padding: 14px;
+  margin: 12px 0;
+}
+
+.wrongTitle {
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.wrongQ {
+  white-space: pre-wrap;
+  line-height: 1.6;
+  margin-bottom: 10px;
+}
+
+.wrongOptions {
+  white-space: pre-wrap;
+  line-height: 1.6;
+  margin: 10px 0;
+}
+
+.answerLine {
+  color: #0f8a45;
+  font-weight: bold;
+}
+
+.wrongAnswer {
+  margin-top: 8px;
+  color: #d93025;
+  font-weight: bold;
+}
+
+.wrongImg {
+  width: 100%;
+  margin: 8px 0;
+  border-radius: 8px;
+}
+
+.restart {
+  width: 100%;
+  padding: 14px;
+  border: 0;
+  border-radius: 10px;
+  background: #111;
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 16px;
+}
+
+.ok {
+  color: #0f8a45;
+  font-weight: bold;
+}
+
+
+.retryWrong {
+  width: 100%;
+  padding: 14px;
+  border: 0;
+  border-radius: 10px;
+  background: #d93025;
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+  margin: 8px 0;
+}
+
+.restart {
+  width: 100%;
+  padding: 14px;
+  border: 0;
+  border-radius: 10px;
+  background: #111;
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+  margin: 8px 0 16px;
+}
